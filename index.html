@@ -498,7 +498,7 @@
         <ul>
           <li>Implemented an LLM-driven symptom-to-specialty parser in provider search, lifting click-through 6&ndash;11&times; across six months of releases.</li>
           <li>Extended and secured a clinical-data integration service: 178 commits spanning security hardening, resilient aggregation, retry logic, per-request deadlines, and monitoring documentation.</li>
-          <li>Built the persistence foundation for continuous, multi-turn conversations in the company's conversational AI assistant, including a security-hardening framework that prevents malicious input from reaching clinical data systems.</li>
+          <li>Built the clinical AI agent that routes requests to tools and skills, with an MCP retrieval tool that searches a vector store of millions of clinical notes kept current by an ingestion pipeline; made it conversational across sessions with a persistence layer behind a security-hardening framework that blocks malicious input from reaching clinical data systems.</li>
           <li>Established a pre-deployment statistical validation gate for patient-matching algorithm changes, quantifying false patient-record merge risk and requiring statistical sign-off before future deployments.</li>
         </ul>
       </li>
@@ -579,7 +579,7 @@
     </div>
     <div class="skill">
       <b>Leadership &amp; Practice</b>
-      <p>Team leadership, mentorship, hiring, stakeholder communication, AI cost governance, LLM product safety, security hardening, vulnerability remediation, incident mitigation, technical standards</p>
+      <p>Team leadership, mentorship, hiring, stakeholder communication, AI cost governance, product safety for LLMs, security hardening, vulnerability remediation, incident mitigation, technical standards</p>
     </div>
   </div>
 </section>
